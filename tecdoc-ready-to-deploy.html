@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile and Laptop Service in Old Perungalathur | TecDoc</title>
+    <meta name="description" content="Premium mobile and laptop repair services in Old Perungalathur, Chennai. Fast, affordable, and reliable service with genuine parts.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#E11D48',
+                            dark: '#0F172A',
+                            light: '#F8FAFC',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .btn-primary {
+            @apply bg-brand-red text-white px-8 py-3 rounded-full font-semibold transition-all hover:bg-red-700 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2;
+        }
+        .btn-secondary {
+            @apply bg-white text-brand-dark border-2 border-brand-dark px-8 py-3 rounded-full font-semibold transition-all hover:bg-brand-dark hover:text-white hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2;
+        }
+        .section-padding { @apply py-16 md:py-24 px-6 md:px-12 max-w-7xl mx-auto; }
+        
+        /* Animations */
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        
+        .nav-scrolled { @apply bg-white shadow-md py-3; }
+        .nav-transparent { @apply bg-transparent py-5; }
+    </style>
+</head>
+<body class="font-sans text-brand-dark bg-white antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 nav-transparent">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <div class="bg-brand-red p-1.5 rounded-lg">
+                    <i data-lucide="smartphone" class="text-white w-6 h-6"></i>
+                </div>
+                <span id="logo-text" class="text-2xl font-bold tracking-tighter text-white">
+                    Tec<span class="text-brand-red">Doc</span>
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="nav-link font-medium text-white hover:text-brand-red transition-colors">Home</a>
+                <a href="#about" class="nav-link font-medium text-white hover:text-brand-red transition-colors">About</a>
+                <a href="#services" class="nav-link font-medium text-white hover:text-brand-red transition-colors">Services</a>
+                <a href="#contact" class="nav-link font-medium text-white hover:text-brand-red transition-colors">Contact</a>
+                <a href="tel:7200311881" class="btn-primary py-2 px-6 text-sm">Call Now</a>
+            </div>
+
+            <button class="md:hidden text-white" id="menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-xl py-6 flex flex-col items-center gap-4 md:hidden">
+            <a href="#" class="text-brand-dark font-medium hover:text-brand-red">Home</a>
+            <a href="#about" class="text-brand-dark font-medium hover:text-brand-red">About</a>
+            <a href="#services" class="text-brand-dark font-medium hover:text-brand-red">Services</a>
+            <a href="#contact" class="text-brand-dark font-medium hover:text-brand-red">Contact</a>
+            <a href="tel:7200311881" class="btn-primary w-2/3">Call Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=2070" alt="Repair Service" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-dark/90 via-brand-dark/70 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 section-padding w-full">
+            <div class="max-w-2xl fade-in">
+                <span class="inline-block bg-brand-red/20 text-brand-red px-4 py-1 rounded-full text-sm font-bold mb-6 backdrop-blur-sm border border-brand-red/30">
+                    Professional Repair Center
+                </span>
+                <h1 class="text-5xl md:text-7xl text-white font-display font-bold mb-6 leading-tight">
+                    Expert Care for Your <span class="text-brand-red underline decoration-4 underline-offset-8">Devices</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed">
+                    Service | Sales | Accessories – Mobile | Laptop | Redeem Code. Trusted local experts in Old Perungalathur.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:7200311881" class="btn-primary">
+                        <i data-lucide="phone" class="w-5 h-5"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/917200311881" class="btn-secondary">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Banner -->
+    <div class="bg-brand-dark py-8 border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-center md:justify-between gap-8">
+            <div class="flex items-center gap-3 text-white/90 font-medium">
+                <i data-lucide="clock" class="text-brand-red"></i> <span>Quick Service</span>
+            </div>
+            <div class="flex items-center gap-3 text-white/90 font-medium">
+                <i data-lucide="shield-check" class="text-brand-red"></i> <span>Genuine Parts</span>
+            </div>
+            <div class="flex items-center gap-3 text-white/90 font-medium">
+                <i data-lucide="award" class="text-brand-red"></i> <span>Affordable Price</span>
+            </div>
+            <div class="flex items-center gap-3 text-white/90 font-medium">
+                <i data-lucide="users" class="text-brand-red"></i> <span>Expert Technicians</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Us -->
+    <section id="about" class="section-padding bg-brand-light">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative fade-in">
+                <img src="https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?auto=format&fit=crop&q=80&w=1000" alt="About TecDoc" class="rounded-2xl shadow-2xl">
+                <div class="absolute -bottom-6 -right-6 bg-brand-red text-white p-8 rounded-2xl hidden md:block">
+                    <p class="text-4xl font-bold">10+</p>
+                    <p class="text-sm font-medium opacity-80 uppercase tracking-widest">Years Experience</p>
+                </div>
+            </div>
+            
+            <div class="fade-in">
+                <h2 class="text-4xl font-display font-bold mb-6">Trusted Service in <span class="text-brand-red">Old Perungalathur</span></h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    TecDoc is a trusted local mobile and laptop service center in Old Perungalathur, Chennai. We provide fast, affordable, and reliable repair services for mobiles and laptops, sell genuine accessories, and offer redeem code services like Google Play and Free Fire.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 font-medium">
+                        <i data-lucide="chevron-right" class="text-brand-red w-4 h-4"></i> Certified Technicians
+                    </li>
+                    <li class="flex items-center gap-3 font-medium">
+                        <i data-lucide="chevron-right" class="text-brand-red w-4 h-4"></i> Fast Turnaround Time
+                    </li>
+                    <li class="flex items-center gap-3 font-medium">
+                        <i data-lucide="chevron-right" class="text-brand-red w-4 h-4"></i> Transparent Pricing
+                    </li>
+                    <li class="flex items-center gap-3 font-medium">
+                        <i data-lucide="chevron-right" class="text-brand-red w-4 h-4"></i> Genuine Spare Parts
+                    </li>
+                </ul>
+                <a href="#contact" class="btn-primary inline-flex">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+            <h2 class="text-4xl font-display font-bold mb-4">Our Professional <span class="text-brand-red">Services</span></h2>
+            <p class="text-gray-600">We offer a wide range of repair and sales services to keep your devices running smoothly.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Service Card 1 -->
+            <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100 fade-in">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=800" alt="Mobile Repair" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 bg-white p-3 rounded-xl shadow-lg text-brand-red">
+                        <i data-lucide="smartphone" class="w-8 h-8"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-brand-red transition-colors">Mobile Repair</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Screen replacement, battery issues, software updates, and water damage recovery.</p>
+                    <a href="tel:7200311881" class="text-brand-red font-bold flex items-center gap-2 text-sm uppercase tracking-wider">Book Service <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+            <!-- Service Card 2 -->
+            <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100 fade-in">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?auto=format&fit=crop&q=80&w=800" alt="Laptop Repair" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 bg-white p-3 rounded-xl shadow-lg text-brand-red">
+                        <i data-lucide="laptop" class="w-8 h-8"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-brand-red transition-colors">Laptop Repair</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">OS installation, hardware upgrades, keyboard replacement, and motherboard repair.</p>
+                    <a href="tel:7200311881" class="text-brand-red font-bold flex items-center gap-2 text-sm uppercase tracking-wider">Book Service <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+            <!-- Service Card 3 -->
+            <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100 fade-in">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=800" alt="Accessories" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 bg-white p-3 rounded-xl shadow-lg text-brand-red">
+                        <i data-lucide="headphones" class="w-8 h-8"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-brand-red transition-colors">Accessories</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Genuine chargers, cables, earphones, premium covers, and screen protectors.</p>
+                    <a href="tel:7200311881" class="text-brand-red font-bold flex items-center gap-2 text-sm uppercase tracking-wider">Shop Now <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+            <!-- Service Card 4 -->
+            <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-gray-100 fade-in">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=800" alt="Redeem Codes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute top-4 right-4 bg-white p-3 rounded-xl shadow-lg text-brand-red">
+                        <i data-lucide="key" class="w-8 h-8"></i>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold mb-3 group-hover:text-brand-red transition-colors">Redeem Codes</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6">Instant Google Play, Free Fire, and other gaming redeem code services.</p>
+                    <a href="tel:7200311881" class="text-brand-red font-bold flex items-center gap-2 text-sm uppercase tracking-wider">Get Code <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Strip -->
+    <div class="bg-brand-red py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <h2 class="text-3xl font-display font-bold text-white mb-2">Ready to fix your device?</h2>
+                <p class="text-white/80">Get a free quote or visit our store today!</p>
+            </div>
+            <a href="tel:7200311881" class="bg-white text-brand-red px-10 py-4 rounded-full font-bold text-2xl shadow-xl hover:scale-105 transition-transform">
+                7200 311 881
+            </a>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-brand-light">
+        <div class="grid lg:grid-cols-2 gap-12">
+            <div class="fade-in">
+                <h2 class="text-4xl font-display font-bold mb-8">Get In <span class="text-brand-red">Touch</span></h2>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="bg-white p-4 rounded-2xl shadow-md text-brand-red">
+                            <i data-lucide="map-pin" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Our Location</h3>
+                            <p class="text-gray-600">3, Kamaraj High Rd, Gandhi Nagar, Old Perungalathur, Tamil Nadu 600063, India</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="bg-white p-4 rounded-2xl shadow-md text-brand-red">
+                            <i data-lucide="phone" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Phone Number</h3>
+                            <a href="tel:7200311881" class="text-gray-600 hover:text-brand-red transition-colors">+91 7200 311 881</a>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="bg-white p-4 rounded-2xl shadow-md text-brand-red">
+                            <i data-lucide="mail" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Email Address</h3>
+                            <a href="mailto:tecdoc321@gmail.com" class="text-gray-600 hover:text-brand-red transition-colors">tecdoc321@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="bg-white p-4 rounded-2xl shadow-md text-brand-red">
+                            <i data-lucide="clock" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Working Hours</h3>
+                            <p class="text-gray-600">Open Daily: 9:00 AM – 9:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="h-[450px] rounded-2xl overflow-hidden shadow-2xl border-4 border-white fade-in">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.888888888888!2d80.09!3d12.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f5888888888b%3A0x8888888888888888!2s3%2C%20Kamaraj%20High%20Rd%2C%20Gandhi%20Nagar%2C%20Old%20Perungalathur%2C%20Tamil%20Nadu%20600063%2C%20India!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="100%" style="border: 0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="bg-brand-red p-1.5 rounded-lg">
+                        <i data-lucide="smartphone" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tighter">Tec<span class="text-brand-red">Doc</span></span>
+                </a>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Your trusted local partner for all mobile and laptop repair needs in Old Perungalathur. Quality service guaranteed.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-brand-red transition-colors">Home</a></li>
+                    <li><a href="#about" class="hover:text-brand-red transition-colors">About Us</a></li>
+                    <li><a href="#services" class="hover:text-brand-red transition-colors">Our Services</a></li>
+                    <li><a href="#contact" class="hover:text-brand-red transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-bold mb-6">Services</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-brand-red transition-colors">Mobile Repair</a></li>
+                    <li><a href="#" class="hover:text-brand-red transition-colors">Laptop Repair</a></li>
+                    <li><a href="#" class="hover:text-brand-red transition-colors">Accessories</a></li>
+                    <li><a href="#" class="hover:text-brand-red transition-colors">Redeem Codes</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+                <p class="text-gray-400 text-sm mb-4">Old Perungalathur, Chennai</p>
+                <p class="text-brand-red font-bold text-lg">+91 7200 311 881</p>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 md:px-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-500 text-xs text-center">
+            <p>© 2026 TecDoc Service Center. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/917200311881" target="_blank" class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center">
+        <i data-lucide="message-circle" class="w-8 h-8"></i>
+    </a>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        const logoText = document.getElementById('logo-text');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const menuToggle = document.getElementById('menu-toggle');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('nav-transparent');
+                logoText.classList.add('text-brand-dark');
+                logoText.classList.remove('text-white');
+                navLinks.forEach(link => {
+                    link.classList.add('text-brand-dark');
+                    link.classList.remove('text-white');
+                });
+                menuToggle.classList.add('text-brand-dark');
+                menuToggle.classList.remove('text-white');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+                navbar.classList.add('nav-transparent');
+                logoText.classList.remove('text-brand-dark');
+                logoText.classList.add('text-white');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-brand-dark');
+                    link.classList.add('text-white');
+                });
+                menuToggle.classList.remove('text-brand-dark');
+                menuToggle.classList.add('text-white');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Simple Scroll Animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
